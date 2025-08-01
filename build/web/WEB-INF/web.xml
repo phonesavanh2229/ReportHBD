@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd">
+    <!-- Session Configuration -->
+    <!--    <servlet-mapping>
+        <servlet-name>PasswordChangeServlet</servlet-name>
+        <url-pattern>/PasswordChangeServlet</url-pattern>
+    </servlet-mapping>-->
+    <servlet-mapping>
+        <servlet-name>UserStatus</servlet-name>
+        <url-pattern>/UserStatus</url-pattern>
+    </servlet-mapping>
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+    <!-- Authentication Servlet -->
+    <servlet>
+        <servlet-name>AuthenticationServlet</servlet-name>
+        <servlet-class>servlet.AuthenticationServlet</servlet-class>
+    </servlet>
+    <!--    <servlet>
+        <servlet-name>PasswordChangeServlet</servlet-name>
+        <servlet-class>servlet.PasswordChangeServlet</servlet-class>
+    </servlet>-->
+    <servlet>
+        <servlet-name>UserStatus</servlet-name>
+        <servlet-class>servlet.UserStatus</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AuthenticationServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>AuthenticationServlet</servlet-name>
+        <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+    <!-- Birthday Check Servlet -->
+    <servlet>
+        <servlet-name>BirthdayCheckServlet</servlet-name>
+        <servlet-class>servlet.BirthdayCheckServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>BirthdayCheckServlet</servlet-name>
+        <url-pattern>/birthdayCheck</url-pattern>
+    </servlet-mapping>
+    <!-- Manage Staffs Servlet -->
+    <servlet>
+        <servlet-name>ManageStaffs</servlet-name>
+        <servlet-class>servlet.ManageStaffs</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ManageStaffs</servlet-name>
+        <url-pattern>/admin/manageStaff</url-pattern>
+    </servlet-mapping>
+    <!-- Manage Roles Servlet -->
+    <servlet>
+        <servlet-name>UserRoleServlet</servlet-name>
+        <servlet-class>servlet.UserRoleServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UserRoleServlet</servlet-name>
+        <url-pattern>/admin/manageUserRole</url-pattern>
+    </servlet-mapping>
+    <!-- Welcome File -->
+    <welcome-file-list>
+        <welcome-file>login.jsp</welcome-file>
+    </welcome-file-list>
+</web-app>

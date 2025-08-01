@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="classes">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/build/web/WEB-INF/classes/jaxb-api-osgi.jar!/" />
+      <root url="jar://$PROJECT_DIR$/build/web/WEB-INF/classes/jsr181-api.jar!/" />
+      <root url="jar://$PROJECT_DIR$/build/web/WEB-INF/classes/javaee-doc-api.jar!/" />
+      <root url="jar://$PROJECT_DIR$/build/web/WEB-INF/classes/javax.annotation-api.jar!/" />
+      <root url="jar://$PROJECT_DIR$/build/web/WEB-INF/classes/jaxws-api.jar!/" />
+      <root url="jar://$PROJECT_DIR$/build/web/WEB-INF/classes/javax.xml.soap-api.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
